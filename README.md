@@ -13,6 +13,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Akashgoyal55/LeetCode-Solved-Questions/tree/master/0001-two-sum) |
+| [0076-minimum-window-substring](https://github.com/Akashgoyal55/LeetCode-Solved-Questions/tree/master/0076-minimum-window-substring) |
 | [0347-top-k-frequent-elements](https://github.com/Akashgoyal55/LeetCode-Solved-Questions/tree/master/0347-top-k-frequent-elements) |
 ## Divide and Conquer
 |  |
@@ -75,6 +76,7 @@
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/Akashgoyal55/LeetCode-Solved-Questions/tree/master/0067-add-binary) |
+| [0076-minimum-window-substring](https://github.com/Akashgoyal55/LeetCode-Solved-Questions/tree/master/0076-minimum-window-substring) |
 | [0097-interleaving-string](https://github.com/Akashgoyal55/LeetCode-Solved-Questions/tree/master/0097-interleaving-string) |
 | [0125-valid-palindrome](https://github.com/Akashgoyal55/LeetCode-Solved-Questions/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/Akashgoyal55/LeetCode-Solved-Questions/tree/master/0344-reverse-string) |
@@ -86,6 +88,7 @@
 ## Sliding Window
 |  |
 | ------- |
+| [0076-minimum-window-substring](https://github.com/Akashgoyal55/LeetCode-Solved-Questions/tree/master/0076-minimum-window-substring) |
 | [0643-maximum-average-subarray-i](https://github.com/Akashgoyal55/LeetCode-Solved-Questions/tree/master/0643-maximum-average-subarray-i) |
 | [0658-find-k-closest-elements](https://github.com/Akashgoyal55/LeetCode-Solved-Questions/tree/master/0658-find-k-closest-elements) |
 ## Dynamic Programming
