@@ -85,6 +85,7 @@
 | ------- |
 | [0007-reverse-integer](https://github.com/Akashgoyal55/LeetCode-Solved-Questions/tree/master/0007-reverse-integer) |
 | [0067-add-binary](https://github.com/Akashgoyal55/LeetCode-Solved-Questions/tree/master/0067-add-binary) |
+| [1518-water-bottles](https://github.com/Akashgoyal55/LeetCode-Solved-Questions/tree/master/1518-water-bottles) |
 ## Sliding Window
 |  |
 | ------- |
@@ -103,6 +104,7 @@
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/Akashgoyal55/LeetCode-Solved-Questions/tree/master/0067-add-binary) |
+| [1518-water-bottles](https://github.com/Akashgoyal55/LeetCode-Solved-Questions/tree/master/1518-water-bottles) |
 ## Depth-First Search
 |  |
 | ------- |
